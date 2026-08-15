@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catatan Cepat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-head">
+        <h1>📓 Catatan</h1>
+        <button class="btn-new" id="btn-new">+ Baru</button>
+      </div>
+      <input type="search" id="search" placeholder="Cari catatan...">
+      <div class="note-list" id="note-list"></div>
+    </aside>
+
+    <main class="editor">
+      <div id="empty-state" class="empty-state">
+        <p>Pilih catatan di sebelah kiri, atau buat catatan baru.</p>
+      </div>
+
+      <div id="editor-area" class="editor-area" hidden>
+        <input type="text" id="note-title" class="note-title" placeholder="Judul catatan...">
+        <input type="text" id="note-tags" class="note-tags" placeholder="tag, dipisah, koma">
+        <textarea id="note-body" class="note-body" placeholder="Tulis catatanmu di sini..."></textarea>
+        <div class="editor-footer">
+          <span id="note-meta" class="note-meta"></span>
+          <button class="btn-delete" id="btn-delete">Hapus</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
